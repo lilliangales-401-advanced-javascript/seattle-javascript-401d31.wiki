@@ -1,0 +1,4 @@
+I found this article on the value of your time fascinating. It really puts into question how we spend our time on unproductive activities, unnecessary stress, and unfulfilling work. One quote that stuck out to me was “Being busy is a form of mental laziness". It made me look back at times in my life when I felt like I was very busy and was using this as an excuse to neglect other important areas of my life. When I look back, I wasn't spending those hours in the day working productively on my work. A lot of time was consumed by worrying what was making me so busy and using meaningless distractions as a temporary release from that stress. I would have felt a lot less busy if I spent more focused hours on my work and used my spare time on activities like exercise and spending time with friends/family. I want to keep this in mind during my 401 course!
+
+https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d
+
