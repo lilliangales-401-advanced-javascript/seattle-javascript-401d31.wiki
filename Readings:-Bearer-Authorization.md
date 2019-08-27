@@ -6,8 +6,6 @@ An open standard that defines a compact and self-contained way for securely tran
 * Payload: claims - statements about an entity and additional data
 * Signature: take the encoded header, the encoded payload, a secret, the algorithm specified in the header, and sign that.
 
-ex. xxxx.yyyy.zzzz
-
 ![](https://cdn.auth0.com/content/jwt/encoded-jwt3.png)
 
 ## How are they secure?
