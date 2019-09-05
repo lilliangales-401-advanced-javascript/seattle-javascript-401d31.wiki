@@ -1,5 +1,5 @@
 # Namespaces 
-allow you to assign different endpoints/paths to your sockets.
+allow you to assign different endpoints/paths to your sockets. The default namespace is / and is the one Socket.IO clients connect to by default.
 
 _server side:_
 const nsp = io.of('/my-namespace');
