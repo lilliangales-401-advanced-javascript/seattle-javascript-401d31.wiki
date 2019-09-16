@@ -5,7 +5,7 @@ Is a syntax extension to JavaScript that produces React elements.
 * React elements are immutable and its children or attributes can't be changed once you create it
 
 Ticking clock example:
-function tick() {
+```function tick() {
   const element = (
     <div>
       <h1>Hello, world!</h1>
