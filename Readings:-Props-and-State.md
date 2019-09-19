@@ -6,3 +6,5 @@ The only legitimate way to update a state after the initial state setup
     return { count: prevState.count - 1}
   })
 }
+
+Functional versus class-components in React
