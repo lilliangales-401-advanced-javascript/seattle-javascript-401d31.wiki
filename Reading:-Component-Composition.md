@@ -13,6 +13,7 @@ In a stateless function you just use props.children
  `}`
 
 # React Router
+Definition: the standard routing library for React. 
 Packages: react-router, react-router-dom, react-router-native
 
 import { BrowserRouter } from 'react-router-dom';
