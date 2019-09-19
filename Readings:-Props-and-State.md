@@ -1,12 +1,12 @@
 # setState() 
 The only legitimate way to update a state after the initial state setup
 
-```changeCount = () => {`
+`changeCount = () => {`
   `this.setState((prevState) => {`
     `return { count: prevState.count - 1}`
   `})`
 `}`
-```
+
 Functional versus class-components in React
 * Class component is easier to use setState() and lifecycle hooks
 * Functional components are easier to read
