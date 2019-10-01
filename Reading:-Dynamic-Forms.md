@@ -1,0 +1,3 @@
+Forms are integral to any modern application, they serve as a basic medium for users to interact with your app. In react, form data is often handled by the component rather than the DOM, and is implemented using controlled components.
+
+You can create custom components for <input>, <textarea>, <select, etc and reuse them to compose a FormContainer component. FormContainer is a container component that renders all of the form elements and handles all of the business logic.
